@@ -1,0 +1,21 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "DME64N-FRONT",
+   "name": "DME64N Custom Front",
+   "catalogue": "DME64N Custom FRONT",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "DME64N custom panels"
+  },
+  {
+   "part": "DME64N-REAR",
+   "name": "DME64N Custom Rear",
+   "catalogue": "DME64N Custom REAR",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "DME64N custom panels"
+  }
+ ]
+}
